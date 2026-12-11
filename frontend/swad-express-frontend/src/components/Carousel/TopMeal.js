@@ -38,7 +38,7 @@ export const topMeals = [
   {
     image:
       "https://i.pinimg.com/1200x/c8/34/e4/c834e4767afd16ac4915a4a55362168e.jpg",
-    title: "Noodels",
+    title: "Noodles",
   },
   {
     image:
